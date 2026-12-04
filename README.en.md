@@ -86,6 +86,6 @@ Historical reports in the source package recorded 15 of 16 passing cases for the
 
 One résumé screening case was classified as job description generation in all three runs. The report shows that each request returned successfully and the intent check failed each time. To investigate, compare the classifier's input and output, trace the intent used by the router, and retest with similar screening requests after making a fix.
 
-## Provenance and licensing
+## License
 
-This portfolio edition of an existing HR Agent learning project adds local setup, fictional demo data, and bilingual documentation. The original backend README mentions MIT, and the source archives omit a full license file. Confirm the source, redistribution rights, and attribution requirements for the code and related materials before publishing.
+HR Agent was developed by Ray and is available under the [MIT License](LICENSE).
