@@ -1,0 +1,12 @@
+.env
+.env.*
+.git
+.venv
+**/__pycache__
+.pytest_cache
+logs
+uploads
+output
+temp
+evals/reports
+skills/hr-agent-email/config.txt

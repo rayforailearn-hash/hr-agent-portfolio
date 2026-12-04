@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {
+      "id": "fictional-jd-approval",
+      "name": "職缺草稿需要確認",
+      "message": "請為虛構的北岸創研寫一份軟件測試工程師職位說明。我想先確認方案，再決定是否生成。",
+      "auto_execute": false,
+      "expected_intent": "jd",
+      "expected_route": "/recruitment/jd-generator",
+      "expected_requires_confirmation": true
+    }
+  ]
+}

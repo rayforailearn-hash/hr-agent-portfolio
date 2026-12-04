@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "id": "fictional-equipment-return",
+      "name": "從示範政策查找設備歸還期限",
+      "user_id": "00000000-0000-0000-0000-000000000001",
+      "knowledge_base_id": "00000000-0000-0000-0000-000000000002",
+      "question": "借用測試設備後，需要在何時歸還？",
+      "should_answer": true,
+      "expected_context_used": true,
+      "reference_answer": "由設備交收日起計，五個工作天內交還設備管理員。",
+      "expected_answer_keywords": ["工作天", "設備管理員"],
+      "expected_context_keywords": ["五個工作天", "設備管理員"]
+    }
+  ]
+}

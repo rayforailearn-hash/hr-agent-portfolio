@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "fictional-qa-engineer-jd",
+      "name": "生成軟件測試工程師職位說明",
+      "workflow_type": 1,
+      "query": "為虛構的北岸創研撰寫軟件測試工程師的職位說明。請列出日常工作、API 測試經驗和自動化測試要求。",
+      "inputs": {
+        "position_title": "軟件測試工程師",
+        "task": "生成職位說明"
+      },
+      "expected_keywords": ["API", "自動化"]
+    },
+    {
+      "id": "fictional-qa-engineer-rubric",
+      "name": "生成軟件測試工程師評分標準",
+      "workflow_type": 2,
+      "query": "為軟件測試工程師設計一份面試評分標準，涵蓋 API 測試、自動化測試和缺陷分析。",
+      "inputs": {
+        "job_title": "軟件測試工程師",
+        "task": "生成面試評分標準"
+      },
+      "expected_keywords": ["API", "自動化"]
+    }
+  ]
+}
